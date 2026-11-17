@@ -16,9 +16,9 @@
 
 ## 🧭 About me
 
-I'm a computer science undergrad working toward becoming a **smart contract auditor**. I write Solidity, I'm learning Rust, and I like digging into how things work at a low level.
+I'm a computer science undergrad working toward becoming a ai security engineer :).
 
-- 🔐 Studying smart contract security, EVM tooling, and DeFi mechanics
+- 🔐 Studying Ai engineering  and 
 - 🧠 Exploring diffusion models and ML applied to AI engineering
 - 🛰️ Building OSINT tools and curated `awesome-*` lists for the community
 - 🔬 Reverse engineering as a hobby (hex editing with [ImHex](https://github.com/whiterose456/ImHex))
