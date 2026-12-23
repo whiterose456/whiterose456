@@ -47,7 +47,7 @@ A selection of projects that reflect what I've been learning and building.
 | [**Solidity Lending Protocol Simulator**](https://github.com/whiterose456/Solidity-lending-protocol) | Educational DeFi lending protocol covering collateralized borrowing, interest accrual, health factors, and liquidation. | Solidity · Hardhat · TypeScript · React |
 | [**Awesome CS & AI Resources**](https://github.com/whiterose456/Awesome-repo-listfortechCS_AI) | Curated collection of repositories, papers, courses, tools, and resources across computer science and AI. | Markdown |
 
-> Some projects are experiments or learning prototypes, not production systems. Their READMEs document implementation details and known limitations.
+> 
 
 ## Tools & technologies
 
